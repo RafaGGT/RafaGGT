@@ -29,36 +29,51 @@ Soy **Rafael Gallegos**, titulado en **Tecnología Médica** y estudiante de **A
 
 ## 📊 GitHub
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RafaGGT&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estadisticas de GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaGGT&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes mas usados" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RafaGGT&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
-</div>
+<table>
+  <tr>
+    <td align="center"><strong>Java</strong><br>4 proyectos destacados</td>
+    <td align="center"><strong>TypeScript</strong><br>1 proyecto destacado</td>
+    <td align="center"><strong>JavaScript</strong><br>1 proyecto destacado</td>
+  </tr>
+</table>
 
 ## 🚀 Proyectos destacados
 
 <table>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/RafaGGT/JWT-Spring-Security">JWT Spring Security</a></h3>
-      <p>Implementación de autenticación y autorización segura con Spring Security y JWT.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RafaGGT/Contactos-springboot-react-Backend">Contactos Spring Boot React — Backend</a></h3>
+      <p>Backend del proyecto Contactos.</p>
+      <sub>Java</sub>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/RafaGGT/Api-Feriados-Lombok-Spring">API Feriados</a></h3>
-      <p>API desarrollada con Spring, Lombok y consumo de datos por una API externa.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RafaGGT/pyme-react-ts-tailwind">PyME React + TypeScript</a></h3>
+      <p>Aplicación frontend para el sistema de gestión PyME.</p>
+      <sub>TypeScript</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/RafaGGT/PokeApi-Thymeleaf">PokeAPI + Thymeleaf</a></h3>
-      <p>Aplicación web que consume PokeAPI y presenta los datos con Spring y Thymeleaf.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RafaGGT/pyme-microservicios">PyME Microservicios</a></h3>
+      <p>Sistema de gestión PyME con microservicios en Spring Boot. Incluye autenticación JWT, roles, rate limiting y OAuth2 con Google.</p>
+      <sub>Java</sub>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/RafaGGT/AluraLiteraturaChallenge">Alura Literatura</a></h3>
-      <p>Desafío de gestión de literatura con Java y persistencia de datos.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RafaGGT/Kanban-react">Kanban React</a></h3>
+      <p>Proyecto Kanban desarrollado con React.</p>
+      <sub>JavaScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RafaGGT/Kanban-Spring">Kanban Spring</a></h3>
+      <p>Proyecto Kanban desarrollado con Spring.</p>
+      <sub>Java</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RafaGGT/FYAG-proyecto-beta">FYAG — Proyecto integrado</a></h3>
+      <p>Proyecto integrado para INACAP.</p>
+      <sub>Java</sub>
     </td>
   </tr>
 </table>

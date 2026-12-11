@@ -81,7 +81,6 @@ Soy **Rafael Gallegos**, titulado en **Tecnología Médica** y estudiante de **A
 <div align="center">
 
 **Gracias por visitar mi perfil.** <br>
-`¡Construyamos algo interesante juntos!`
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Pie de pagina" />
 
